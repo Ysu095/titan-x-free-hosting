@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TITAN X FREE HOSTING</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">TX</div><div><b>TITAN X</b><small>FREE HOSTING</small></div></div>
+    <div class="nav-label">CONTROL PANEL</div>
+    <button class="nav active" id="nav-home">▦ &nbsp; Dashboard</button>
+    <button class="nav" id="nav-servers">◈ &nbsp; My Servers</button>
+    <div class="side-bottom"><span class="dot"></span> Panel status <b>Ready</b><small>Community edition</small></div>
+  </aside>
+  <main class="main">
+    <header><div><div class="eyebrow">MINECRAFT CONTROL CENTER</div><h1 id="page-title">Dashboard</h1></div>
+      <div class="user-area"><span id="welcome-user">Guest</span><button class="ghost hidden" id="logout">Log out</button></div>
+    </header>
+    <section id="auth-view" class="auth-layout">
+      <div class="hero"><div class="pill">✦ YOUR WORLD. YOUR SERVER.</div><h2>Build your<br><span>own world.</span></h2><p>Create and manage your Minecraft server from one clean control panel.</p><div class="hero-stats"><div><b>20 GB</b><small>Target storage / server</small></div><div><b>5 TYPES</b><small>Server software choices</small></div></div></div>
+      <div class="auth-card"><div class="tabs"><button class="tab active" data-tab="login">Login</button><button class="tab" data-tab="signup">Create account</button></div>
+        <h3 id="auth-title">Welcome back</h3><p class="muted" id="auth-sub">Login to manage your servers.</p>
+        <form id="auth-form"><label>Username</label><input name="username" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+" required placeholder="Your username"><label>Password</label><input name="password" type="password" minlength="10" required placeholder="At least 10 characters"><button class="primary full" id="auth-submit">Login to panel</button></form>
+        <div id="auth-message" class="message"></div><small class="muted security-note">Use a unique password. Accounts are stored on this installation.</small>
+      </div>
+    </section>
+    <section id="app-view" class="hidden">
+      <div class="stats"><div class="stat"><small>TOTAL SERVERS</small><b id="stat-total">0</b><span>In your account</span></div><div class="stat"><small>ONLINE SERVERS</small><b id="stat-online">0</b><span>Panel status</span></div><div class="stat"><small>STORAGE TARGET</small><b>20 GB</b><span>Per server</span></div></div>
+      <div class="section-head"><div><h2>Your servers</h2><p class="muted">Create a new Minecraft server or manage an existing one.</p></div><button class="primary" id="new-server">＋ Create server</button></div>
+      <div id="server-list" class="server-grid"></div>
+      <div id="empty-state" class="empty"><div class="empty-icon">◇</div><h3>No servers yet</h3><p>Create your first server to get started.</p><button class="primary" id="empty-create">Create your first server</button></div>
+      <div class="notice"><b>Prototype notice</b><span>Server start/stop is simulated in this version. Real public hosting needs a secured game-node provider, domain DNS and actual storage capacity.</span></div>
+    </section>
+    <section id="create-view" class="hidden">
+      <button class="back" id="back-home">← Back to dashboard</button><div class="form-card"><div class="eyebrow">NEW INSTANCE</div><h2>Create a server</h2><p class="muted">Choose the server type and Minecraft version.</p>
+      <form id="create-form"><label>Server name</label><input name="name" required minlength="3" maxlength="32" placeholder="My Survival World">
+      <label>Server type</label><div class="type-grid">
+        <label class="type-option"><input type="radio" name="type" value="java-paper" checked><b>Java Paper</b><small>Plugins • Performance</small></label>
+        <label class="type-option"><input type="radio" name="type" value="java-purpur"><b>Java Purpur</b><small>Customizable gameplay</small></label>
+        <label class="type-option"><input type="radio" name="type" value="java-vanilla"><b>Java Vanilla</b><small>Official-style gameplay</small></label>
+        <label class="type-option"><input type="radio" name="type" value="bedrock"><b>Bedrock</b><small>Bedrock Dedicated Server</small></label>
+        <label class="type-option wide"><input type="radio" name="type" value="crossplay"><b>Java + Bedrock</b><small>Crossplay using Geyser / Floodgate</small></label>
+      </div>
+      <label>Minecraft version</label><select name="version" id="version-select"></select>
+      <div class="message" id="create-message"></div><button class="primary full">Create server</button></form></div>
+    </section>
+    <section id="detail-view" class="hidden">
+      <button class="back" id="detail-back">← Back to servers</button><div id="detail-content"></div>
+    </section>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
